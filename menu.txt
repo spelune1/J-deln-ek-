@@ -19,13 +19,15 @@
 	<meta property="og:url" content="https://www.mshalasova.cz/jidelnicek/" />
 	<meta property="og:site_name" content="Mateřská škola Pohádka" />
 	<meta property="article:publisher" content="https://www.facebook.com/profile.php?id=100063321525708" />
-	<meta property="article:modified_time" content="2025-07-06T10:13:04+00:00" />
+	<meta property="article:modified_time" content="2026-12-03T13:03:58+00:00" />
 	<meta property="og:image" content="https://www.mshalasova.cz/wp-content/uploads/2025/07/jidelnicek_icon.png" />
 	<meta property="og:image:width" content="512" />
 	<meta property="og:image:height" content="512" />
 	<meta property="og:image:type" content="image/png" />
 	<meta name="twitter:card" content="summary_large_image" />
-	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/","url":"https:\/\/www.mshalasova.cz\/jidelnicek\/","name":"Jídelníček - Mateřská škola Pohádka","isPartOf":{"@id":"https:\/\/www.mshalasova.cz\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#primaryimage"},"image":{"@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#primaryimage"},"thumbnailUrl":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/07\/jidelnicek_icon.png","datePublished":"2025-07-06T08:32:46+00:00","dateModified":"2025-07-06T10:13:04+00:00","breadcrumb":{"@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#breadcrumb"},"inLanguage":"cs","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.mshalasova.cz\/jidelnicek\/"]}]},{"@type":"ImageObject","inLanguage":"cs","@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#primaryimage","url":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/07\/jidelnicek_icon.png","contentUrl":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/07\/jidelnicek_icon.png","width":512,"height":512},{"@type":"BreadcrumbList","@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.mshalasova.cz\/"},{"@type":"ListItem","position":2,"name":"Jídelníček"}]},{"@type":"WebSite","@id":"https:\/\/www.mshalasova.cz\/#website","url":"https:\/\/www.mshalasova.cz\/","name":"Mateřská škola Pohádka","description":"Webová stránka MŠ Halasova Ostrov","publisher":{"@id":"https:\/\/www.mshalasova.cz\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.mshalasova.cz\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"cs"},{"@type":"Organization","@id":"https:\/\/www.mshalasova.cz\/#organization","name":"Mateřská škola Ostrov, Halasova 765, příspěvková organizace","url":"https:\/\/www.mshalasova.cz\/","logo":{"@type":"ImageObject","inLanguage":"cs","@id":"https:\/\/www.mshalasova.cz\/#\/schema\/logo\/image\/","url":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/06\/cropped-302121641_511339050986808_7579833669275129072_n.jpg","contentUrl":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/06\/cropped-302121641_511339050986808_7579833669275129072_n.jpg","width":512,"height":512,"caption":"Mateřská škola Ostrov, Halasova 765, příspěvková organizace"},"image":{"@id":"https:\/\/www.mshalasova.cz\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/profile.php?id=100063321525708"]}]}</script>
+	<meta name="twitter:label1" content="Odhadovaná doba čtení" />
+	<meta name="twitter:data1" content="1 minuta" />
+	<script type="application/ld+json" class="yoast-schema-graph">{"@context":"https:\/\/schema.org","@graph":[{"@type":"WebPage","@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/","url":"https:\/\/www.mshalasova.cz\/jidelnicek\/","name":"Jídelníček - Mateřská škola Pohádka","isPartOf":{"@id":"https:\/\/www.mshalasova.cz\/#website"},"primaryImageOfPage":{"@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#primaryimage"},"image":{"@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#primaryimage"},"thumbnailUrl":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/07\/jidelnicek_icon.png","datePublished":"2025-07-06T08:32:46+00:00","dateModified":"2026-12-03T13:03:58+00:00","breadcrumb":{"@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#breadcrumb"},"inLanguage":"cs","potentialAction":[{"@type":"ReadAction","target":["https:\/\/www.mshalasova.cz\/jidelnicek\/"]}]},{"@type":"ImageObject","inLanguage":"cs","@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#primaryimage","url":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/07\/jidelnicek_icon.png","contentUrl":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/07\/jidelnicek_icon.png","width":512,"height":512},{"@type":"BreadcrumbList","@id":"https:\/\/www.mshalasova.cz\/jidelnicek\/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https:\/\/www.mshalasova.cz\/"},{"@type":"ListItem","position":2,"name":"Jídelníček"}]},{"@type":"WebSite","@id":"https:\/\/www.mshalasova.cz\/#website","url":"https:\/\/www.mshalasova.cz\/","name":"Mateřská škola Pohádka","description":"Webová stránka MŠ Halasova Ostrov","publisher":{"@id":"https:\/\/www.mshalasova.cz\/#organization"},"potentialAction":[{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https:\/\/www.mshalasova.cz\/?s={search_term_string}"},"query-input":{"@type":"PropertyValueSpecification","valueRequired":true,"valueName":"search_term_string"}}],"inLanguage":"cs"},{"@type":"Organization","@id":"https:\/\/www.mshalasova.cz\/#organization","name":"Mateřská škola Ostrov, Halasova 765, příspěvková organizace","url":"https:\/\/www.mshalasova.cz\/","logo":{"@type":"ImageObject","inLanguage":"cs","@id":"https:\/\/www.mshalasova.cz\/#\/schema\/logo\/image\/","url":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/06\/cropped-302121641_511339050986808_7579833669275129072_n.jpg","contentUrl":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2025\/06\/cropped-302121641_511339050986808_7579833669275129072_n.jpg","width":512,"height":512,"caption":"Mateřská škola Ostrov, Halasova 765, příspěvková organizace"},"image":{"@id":"https:\/\/www.mshalasova.cz\/#\/schema\/logo\/image\/"},"sameAs":["https:\/\/www.facebook.com\/profile.php?id=100063321525708"]}]}</script>
 	<!-- / Yoast SEO plugin. -->
 
 
@@ -313,7 +315,7 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='e-animation-bounceInUp-css' href='https://www.mshalasova.cz/wp-content/plugins/elementor/assets/lib/animations/styles/bounceInUp.min.css?ver=3.29.2' media='all' />
 <link rel='stylesheet' id='e-motion-fx-css' href='https://www.mshalasova.cz/wp-content/plugins/elementor-pro/assets/css/modules/motion-fx.min.css?ver=3.29.2' media='all' />
 <link rel='stylesheet' id='e-shapes-css' href='https://www.mshalasova.cz/wp-content/plugins/elementor/assets/css/conditionals/shapes.min.css?ver=3.29.2' media='all' />
-<link rel='stylesheet' id='elementor-post-990840-css' href='https://www.mshalasova.cz/wp-content/uploads/elementor/css/post-990840.css?ver=1752664090' media='all' />
+<link rel='stylesheet' id='elementor-post-990840-css' href='https://www.mshalasova.cz/wp-content/uploads/elementor/css/post-990840.css?ver=1796303038' media='all' />
 <link rel='stylesheet' id='elementor-post-67-css' href='https://www.mshalasova.cz/wp-content/uploads/elementor/css/post-67.css?ver=1754425057' media='all' />
 <link rel='stylesheet' id='elementor-post-381-css' href='https://www.mshalasova.cz/wp-content/uploads/elementor/css/post-381.css?ver=1770664339' media='all' />
 <link rel='stylesheet' id='tablepress-default-css' href='https://www.mshalasova.cz/wp-content/tablepress-combined.min.css?ver=36' media='all' />
@@ -922,90 +924,7 @@ gtag("config", "GT-K8MDTQ8J");
 		<div class="elementor-element elementor-element-632f8045 e-con-full e-flex e-con e-child" data-id="632f8045" data-element_type="container">
 				<div class="elementor-element elementor-element-7e689227 elementor-widget elementor-widget-shortcode" data-id="7e689227" data-element_type="widget" data-widget_type="shortcode.default">
 				<div class="elementor-widget-container">
-							<div class="elementor-shortcode">
-<table id="tablepress-5" class="tablepress tablepress-id-5 tbody-has-connected-cells">
-<tbody class="row-striping row-hover">
-<tr class="row-1">
-	<td colspan="3" class="column-1"><div class="nadpis-jidelnicek">30.11. - 04.12.2026</div></td>
-</tr>
-<tr class="row-2">
-	<td colspan="3" class="column-1"><div class="nadpis-jidelnicek">PONDĚLÍ</div></td>
-</tr>
-<tr class="row-3">
-	<td class="column-1">Přesnídávka</td><td class="column-2">CHLÉB, MÁSO, PLÁTKOVÝ SÝR, ČAJ,MLÉKO,OVOCE, ZELENINA  (A: 01, 07, )</td><td class="column-3"></td>
-</tr>
-<tr class="row-4">
-	<td class="column-1">Polévka</td><td class="column-2">ZELENINOVÁ S MÁSLOVOU JÍŠKOU (A:  01, 07, 09, )</td><td class="column-3"></td>
-</tr>
-<tr class="row-5">
-	<td class="column-1">Oběd</td><td class="column-2">ŘECKÁ MUSAKA, TROPICO (A:  07, )</td><td class="column-3"></td>
-</tr>
-<tr class="row-6">
-	<td class="column-1">Svačina</td><td class="column-2">SUŠENKA , ČAJ (A: 01, )</td><td class="column-3"></td>
-</tr>
-<tr class="row-7">
-	<td colspan="3" class="column-1"><div class="nadpis-jidelnicek">ÚTERÝ</div></td>
-</tr>
-<tr class="row-8">
-	<td class="column-1">Přesnídávka</td><td class="column-2">CHLÉB, TVAROHOVÁ POMAZÁNKA S RAJČATY, ČAJ, OVOCE, ZELENINA(A: 01, 07, 09 )</td><td class="column-3"></td>
-</tr>
-<tr class="row-9">
-	<td class="column-1">Polévka</td><td class="column-2">KVĚTÁKOVÁ S VEJCEM (A: 01, 09)</td><td class="column-3"></td>
-</tr>
-<tr class="row-10">
-	<td class="column-1">Oběd</td><td class="column-2">PLNĚNÍ BRAMBOROVÉ KNEDLÍKY, ZELÍ, CIBULKA, ČAJ (A: 01, 03, 10 )</td><td class="column-3"></td>
-</tr>
-<tr class="row-11">
-	<td class="column-1">Svačina</td><td class="column-2">CHLÉB S MÁSLEM, ČAJ  (A : 01, 07)</td><td class="column-3"></td>
-</tr>
-<tr class="row-12">
-	<td colspan="3" class="column-1"><div class="nadpis-jidelnicek">STŘEDA</div></td>
-</tr>
-<tr class="row-13">
-	<td class="column-1">Přesnídávka</td><td class="column-2">CHLÉB, TAVENÝ SÝR , ČAJ, KAKAO, OVOCE, ZELENINA ( A:01, 07, 09)</td><td class="column-3"></td>
-</tr>
-<tr class="row-14">
-	<td class="column-1">Polévka</td><td class="column-2">ZELENINOVÁ S JÁTROVÝMI NOKY (A: 01, 03, 09  )</td><td class="column-3"></td>
-</tr>
-<tr class="row-15">
-	<td class="column-1">Oběd</td><td class="column-2">VEPŘOVÝ GULÁŠ, TĚSTOVINY, SIRUP ( A: 01, 07, 09)</td><td class="column-3"></td>
-</tr>
-<tr class="row-16">
-	<td class="column-1">Svačina</td><td class="column-2">CHLÉB, DROŽĎOVÁ POMAZÁNKA S PAŽITKOU, ČAJ  (A: 01, 03, 07)</td><td class="column-3"></td>
-</tr>
-<tr class="row-17">
-	<td colspan="3" class="column-1"><div class="nadpis-jidelnicek">ČTVRTEK</div></td>
-</tr>
-<tr class="row-18">
-	<td class="column-1">Přesnídávka</td><td class="column-2">CHLÉB, ŠPENÁTOVÁ POMAZÁNKA, ČAJ, BÍLÁ KÁVA, OVOCE, ZELENINAA: ( 01, 07  09, )</td><td class="column-3"></td>
-</tr>
-<tr class="row-19">
-	<td class="column-1">Polévka</td><td class="column-2">PREJTOVÁ SE ZELENINOVU  (01, 09)</td><td class="column-3"></td>
-</tr>
-<tr class="row-20">
-	<td class="column-1">Oběd</td><td class="column-2">MAŠLIČKY S DRCENÝMI RAJČATY A BAZALKOU, ČAJ A: 01,  03, 10 )</td><td class="column-3"></td>
-</tr>
-<tr class="row-21">
-	<td class="column-1">Svačina</td><td class="column-2">ROHLÍK, SÝR ŽERVÉ, ČAJ, KAKAO, OVOCE, ZELENINA ČAJ (A: 01, 07, 09 )</td><td class="column-3"></td>
-</tr>
-<tr class="row-22">
-	<td colspan="3" class="column-1"><div class="nadpis-jidelnicek">PÁTEK</div></td>
-</tr>
-<tr class="row-23">
-	<td class="column-1">Přesnídávka</td><td class="column-2">JOGURT OVOCNÝ ,  ROHLÍK, ČAJ, OVOCE, ZELENINA  (A: 01, 07, 09)</td><td class="column-3"></td>
-</tr>
-<tr class="row-24">
-	<td class="column-1">Polévka</td><td class="column-2">PÓRKOVÁ SE SMETANOU (A: 07, 09,  )</td><td class="column-3"></td>
-</tr>
-<tr class="row-25">
-	<td class="column-1">Oběd</td><td class="column-2">KUŘECÍ STEHNO , PEČENÉ BRAMBORY, MM, PŘÍLOHA, ČAJ ( A:  07 )</td><td class="column-3"></td>
-</tr>
-<tr class="row-26">
-	<td class="column-1">Svačina</td><td class="column-2">OVOCNÁ MŘÍŽKA,  VANILKOVÉ MLÉKO ( A 01, 03, 09 )</td><td class="column-3"></td>
-</tr>
-</tbody>
-</table>
-<!-- #tablepress-5 from cache --></div>
+							<div class="elementor-shortcode"><div class="_df_book df-lite" id="df_1001886"  _slug="jidelnicek" data-title="jidelnicek" wpoptions="true" thumbtype="" ></div><script class="df-shortcode-script" nowprocket type="application/javascript">window.option_df_1001886 = {"outline":[],"autoEnableOutline":"false","autoEnableThumbnail":"false","overwritePDFOutline":"false","direction":"1","pageSize":"0","source":"https:\/\/www.mshalasova.cz\/wp-content\/uploads\/2026\/12\/jidelnicek-1.pdf","wpOptions":"true"}; if(window.DFLIP && window.DFLIP.parseBooks){window.DFLIP.parseBooks();}</script></div>
 						</div>
 				</div>
 				</div>
@@ -2501,7 +2420,7 @@ window._googlesitekit.contentEvents = {"postID":990840,"isReadableSinglePost":fa
 </script>
 <script id="googlesitekit-events-provider-content-events-js" src="https://www.mshalasova.cz/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js" defer></script>
 <script id="cmplz-cookiebanner-js-extra">
-var complianz = {"prefix":"cmplz_","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"32","version":"7.5.0","store_consent":"","do_not_track_enabled":"1","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://www.mshalasova.cz/wp-json/complianz/v1/","locale":"lang=cs&locale=cs_CZ","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"30","cookie_path":"/","categories":{"statistics":"statistika","marketing":"marketing"},"tcf_active":"","placeholdertext":"Klepnut\u00edm p\u0159ijm\u011bte marketingov\u00e9 soubory cookie a povolte tento obsah","css_file":"https://www.mshalasova.cz/wp-content/uploads/complianz/css/banner-{banner_id}-{type}.css?v=32","page_links":{"eu":{"cookie-statement":{"title":"","url":"https://www.mshalasova.cz/mikulasska-nadilka/"},"privacy-statement":{"title":"Z\u00e1sady ochrany osobn\u00edch \u00fadaj\u016f","url":"https://www.mshalasova.cz/zasady-ochrany-osobnich-udaju/"}}},"tm_categories":"1","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Klepnut\u00edm p\u0159ijm\u011bte marketingov\u00e9 soubory cookie a povolte tento obsah"};
+var complianz = {"prefix":"cmplz_","user_banner_id":"1","set_cookies":[],"block_ajax_content":"","banner_version":"32","version":"7.5.0","store_consent":"","do_not_track_enabled":"1","consenttype":"optin","region":"eu","geoip":"","dismiss_timeout":"","disable_cookiebanner":"","soft_cookiewall":"","dismiss_on_scroll":"","cookie_expiry":"365","url":"https://www.mshalasova.cz/wp-json/complianz/v1/","locale":"lang=cs&locale=cs_CZ","set_cookies_on_root":"","cookie_domain":"","current_policy_id":"30","cookie_path":"/","categories":{"statistics":"statistika","marketing":"marketing"},"tcf_active":"","placeholdertext":"Klepnut\u00edm p\u0159ijm\u011bte marketingov\u00e9 soubory cookie a povolte tento obsah","css_file":"https://www.mshalasova.cz/wp-content/uploads/complianz/css/banner-{banner_id}-{type}.css?v=32","page_links":{"eu":{"cookie-statement":{"title":"","url":"https://www.mshalasova.cz/motylci-2026-2027/"},"privacy-statement":{"title":"Z\u00e1sady ochrany osobn\u00edch \u00fadaj\u016f","url":"https://www.mshalasova.cz/zasady-ochrany-osobnich-udaju/"}}},"tm_categories":"1","forceEnableStats":"","preview":"","clean_cookies":"","aria_label":"Klepnut\u00edm p\u0159ijm\u011bte marketingov\u00e9 soubory cookie a povolte tento obsah"};
 //# sourceURL=cmplz-cookiebanner-js-extra
 </script>
 <script defer id="cmplz-cookiebanner-js" src="https://www.mshalasova.cz/wp-content/plugins/complianz-gdpr/cookiebanner/js/complianz.min.js?ver=1782129387"></script>
